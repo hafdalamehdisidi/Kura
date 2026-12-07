@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: kura
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/kura?serverTimezone=Europe/Madrid&allowPublicKeyRetrieval=true&useSSL=false}
+    username: ${DB_USER:kura}
+    password: ${DB_PASSWORD:kura123}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: true
+
+server:
+  port: 8080
